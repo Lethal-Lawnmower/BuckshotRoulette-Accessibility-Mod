@@ -1,0 +1,29 @@
+# Build outputs
+output/
+split/
+full_extract/
+tools/
+extracted/
+
+# Large files (not needed in repo)
+*.exe
+*.pck
+*.patch
+*.zip
+
+# Keep delta_patcher structure but not the huge patch file
+delta_patcher/accessibility.patch
+delta_patcher/xdelta3-3.1.0-x86_64.exe
+
+# Working files
+CLAUDE.md
+CLAUDE_README.md
+discord_writeup.txt
+
+# Claude CLI
+.claude/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
