@@ -8,7 +8,7 @@ This mod adds Text-to-Speech support using Godot 4's built-in `DisplayServer.tts
 
 ## ⚠️ Early Access
 
-**This is an early access release.** The mod is functional but not complete. Work will resume on Friday.
+**This is an early access release.** The mod is functional but not complete.
 
 If you're unsure, **wait for a stable release** before purchasing the game.
 
@@ -31,13 +31,13 @@ Download `BuckshotRoulette-Accessibility-Mod.zip` from the releases page.
 - ✅ All 9 items announced when used
 - ✅ Dealer dialogue read aloud
 - ✅ Item positions on table (Left/Right slot 1-4)
-- ✅ Held item announced when placing
+- ✅ Slot availability during item placement ("Left slot 1 empty" / "Right slot 2 occupied by Beer")
+- ✅ Dealer healing announced (cigarettes & medicine)
 - ✅ Menu navigation
 - ✅ Signature keyboard accessible
 - ✅ F1-F4 hotkeys (status, repeat, toggle, terminal stats)
 
 ### Known Issues
-- ❌ Dealer healing NOT announced
 - ❌ Multiplayer does NOT work
 - ❌ Options menu requires manual navigation (press Enter twice to access settings)
 
@@ -154,4 +154,4 @@ This mod is provided as-is for accessibility purposes. It does not contain any o
 
 ---
 
-**Last Updated:** February 9, 2026
+**Last Updated:** February 10, 2026
