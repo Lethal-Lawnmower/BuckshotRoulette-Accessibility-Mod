@@ -75,9 +75,18 @@ C:\BR-Accessibility-Mod\
 - `scripts/BurnerPhone.gd` - Burner phone item specifics
 - `scripts/MedicineManager.gd` - Medicine item specifics
 
-### Multiplayer Scripts (NOT WORKING)
-- `multiplayer/global scripts/MP_RoundManager.gd`
-- `multiplayer/user scripts/MP_ShotgunInteraction.gd`
+### Multiplayer Scripts (partial)
+- `multiplayer/global scripts/MP_RoundManager.gd` - Turn announcements
+- `multiplayer/global scripts/MP_ButtonClassMain.gd` - Main menu & lobby button navigation
+- `multiplayer/global scripts/MP_ButtonClass.gd` - In-round UI button navigation
+- `multiplayer/global scripts/MP_ShellLoader.gd` - Shell count announcements
+- `multiplayer/global scripts/MP_WinManager.gd` - Round winner announcements
+- `multiplayer/user scripts/MP_ShotgunInteraction.gd` - Shooting & shot results
+- `multiplayer/user scripts/MP_ItemInteraction.gd` - Item use announcements
+- `multiplayer/user scripts/MP_ItemManager.gd` - Item grabbing phase announcement
+- `multiplayer/user scripts/MP_DeathManager.gd` - Death announcements
+
+Still not covered: match customization screens, detailed lobby/connection state changes (player joined/left, ready state).
 
 ---
 

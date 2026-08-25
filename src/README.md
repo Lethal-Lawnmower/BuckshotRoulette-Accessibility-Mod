@@ -5,7 +5,7 @@ This folder contains the 22 modified GDScript files that add TTS accessibility t
 ## Structure
 
 - `scripts/` - Single-player mode scripts (20 files)
-- `multiplayer/scripts/` - Multiplayer mode scripts (2 files, incomplete)
+- `multiplayer/scripts/` - Multiplayer mode scripts (9 files, partial coverage - see BUILDING.md)
 
 ## Usage
 
