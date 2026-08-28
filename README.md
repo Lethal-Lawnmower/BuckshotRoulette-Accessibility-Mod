@@ -38,7 +38,7 @@ Download `BuckshotRoulette-Accessibility-Mod.zip` from the releases page.
 - ✅ F1-F4 hotkeys (status, repeat, toggle, terminal stats)
 
 ### Known Issues
-- ❌ Multiplayer does NOT work
+- ⚠️ Multiplayer accessibility is partial: menu/lobby navigation, turn announcements, shooting, item use, shell loading, item grabbing, death, and round wins are announced. Some multiplayer-only screens (match customization, in-depth lobby state changes) are still silent.
 - ❌ Options menu requires manual navigation (press Enter twice to access settings)
 
 ---
